@@ -4,70 +4,81 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Website</title>
+    <script>
+        /* Apply the saved theme before first paint to avoid a flash */
+        try { document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || 'dark'); } catch (e) {}
+    </script>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="home-page">
 
-    <!-- Light/dark mode toggle -->
-    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light/dark mode">☀️</button>
+    <header class="site-header">
+        <nav class="tabs" aria-label="Main">
+            <a class="tab" href="index.html" aria-current="page">Home</a>
+            <a class="tab" href="resume.html">Resume</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light/dark mode">☀️</button>
+    </header>
 
-    <!-- LEFT: bio (stays in place) -->
-    <aside class="bio">
-        <h1>Welcome :)</h1>
+    <div class="home">
+        <!-- LEFT: bio (stays in place) -->
+        <aside class="bio">
+            <h1>Welcome :)</h1>
 
-        <div class="bio-details">
-            <p class="label">Bio</p>
-            <p>Name</p>
-            <p>Major</p>
-        </div>
-
-        <p class="mission">A short paragraph about my mission statement, wow!</p>
-    </aside>
-
-    <!-- RIGHT: scrollable articles -->
-    <main class="articles">
-        <h2>Things</h2>
-
-        <a class="card" href="#">
-            <div class="card-image">IMAGE</div>
-            <div class="card-text">
-                <h3>Title</h3>
-                <p>Hello, is this thing on?</p>
+            <div class="bio-details">
+                <p class="label">Bio</p>
+                <p>Name</p>
+                <p>Major</p>
             </div>
-        </a>
 
-        <a class="card" href="#">
-            <div class="card-image">IMAGE</div>
-            <div class="card-text">
-                <h3>Title</h3>
-                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
-            </div>
-        </a>
+            <p class="mission">A short paragraph about my mission statement.</p>
+        </aside>
 
-        <a class="card" href="#">
-            <div class="card-image">IMAGE</div>
-            <div class="card-text">
-                <h3>Title</h3>
-                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-            </div>
-        </a>
+        <!-- RIGHT: scrollable articles -->
+        <main class="articles">
+            <h2>Articles</h2>
 
-        <a class="card" href="#">
-            <div class="card-image">IMAGE</div>
-            <div class="card-text">
-                <h3>Title</h3>
-                <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim.</p>
-            </div>
-        </a>
+            <a class="card" href="#">
+                <div class="card-image">IMAGE</div>
+                <div class="card-text">
+                    <h3>Title</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+                </div>
+            </a>
 
-        <a class="card" href="#">
-            <div class="card-image">IMAGE</div>
-            <div class="card-text">
-                <h3>Title</h3>
-                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
-            </div>
-        </a>
-    </main>
+            <a class="card" href="#">
+                <div class="card-image">IMAGE</div>
+                <div class="card-text">
+                    <h3>Title</h3>
+                    <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+                </div>
+            </a>
+
+            <a class="card" href="#">
+                <div class="card-image">IMAGE</div>
+                <div class="card-text">
+                    <h3>Title</h3>
+                    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                </div>
+            </a>
+
+            <a class="card" href="#">
+                <div class="card-image">IMAGE</div>
+                <div class="card-text">
+                    <h3>Title</h3>
+                    <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim.</p>
+                </div>
+            </a>
+
+            <a class="card" href="#">
+                <div class="card-image">IMAGE</div>
+                <div class="card-text">
+                    <h3>Title</h3>
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+                </div>
+            </a>
+        </main>
+    </div>
 
     <script src="script.js" defer></script>
 </body>
